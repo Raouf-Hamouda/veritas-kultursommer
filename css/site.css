@@ -214,7 +214,7 @@ p,li{text-wrap:pretty}
   .win p{display:none}
   .list{padding-top:22px;margin:0}
   .list li{padding-bottom:24px}
-  .list a{font-size:clamp(33px,10vw,60px);padding:.1em 0 .08em}
+  .list a{font-size:clamp(28px,9.4vw,60px);padding:.1em 0 .08em}
   .list a.long{font-size:clamp(24px,8.35vw,52px)}
   .list p{display:block;color:var(--soft);max-width:30em;text-wrap:balance;transition:color .3s}
   .list .on p{color:var(--ink)}
