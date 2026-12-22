@@ -64,7 +64,7 @@ p,li{text-wrap:pretty}
 .first{display:flex;flex-direction:column;height:100vh;height:100svh;min-height:584px;max-height:1224px}
 .open{position:relative;flex:1;min-height:0;overflow:hidden;container-type:inline-size;background:linear-gradient(#8e7ffd,#c9c2fb 34%,#e4e2f6 52%,#ffe9e1 68%,#ff6633 88%)}
 .open canvas{position:absolute;inset:0;height:100%}
-.open h1{position:absolute;left:var(--m);bottom:0;margin-left:-.0283em;font:400 calc((100vw - 2*var(--m))*var(--k))/.7 VAC,serif;font-size:calc((100cqw - 2*var(--m))*var(--k));text-transform:uppercase;white-space:nowrap;color:#000;pointer-events:none}
+.open h1{position:absolute;left:var(--m);bottom:calc(-.0035em - .9px);margin-left:-.0283em;font:400 calc((100vw - 2*var(--m))*var(--k))/.7 VAC,serif;font-size:calc((100cqw - 2*var(--m))*var(--k));text-transform:uppercase;white-space:nowrap;color:#000;pointer-events:none}
 .open{--k:.18}
 .open h1 span{display:inline-block;animation:rise 1.25s var(--out) .15s both}
 .open h1 span+span{animation-delay:.27s}
