@@ -1,0 +1,21 @@
+/* Only for the open call: the strip under the opening, the bar on a phone, the Park from the air without addresses. */
+.now time{grid-column:1/span 3;white-space:nowrap;text-transform:uppercase}
+.now p{grid-column:4/span 6}
+.sites a:not([href]),.air a:not([href]){cursor:default}
+
+@media (min-width:861px){
+  #visit .sites a{padding-block:clamp(5px,1.05svh,12px)}
+  #visit .low1{flex-wrap:nowrap;gap:0 24px}
+  #visit .low1 .btn{order:-1;flex:none}
+  #visit .low1 p{flex:1;padding:0;font-size:var(--low);line-height:1.3;color:var(--soft);text-wrap:balance}
+}
+/* on a phone the button "Apply" stays at the foot of the screen, so the bar above carries only the other language */
+@media (max-width:860px){
+  .head .tongue{display:block;margin:0 -8px 0 auto}
+  .now{grid-template-columns:1fr;row-gap:6px;padding-block:14px 18px}
+  .now time,.now p,.now .btn{grid-column:1}
+  .now time{font-size:38px}
+  .now .btn{justify-self:stretch;height:56px;font-size:19px;margin-top:10px}
+  .end .ways div{grid-column:span 5}
+  .end .ways div+div{grid-column:span 7;font-size:17px}
+}
