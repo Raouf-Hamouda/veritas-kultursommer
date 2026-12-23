@@ -28,4 +28,4 @@ openEl.addEventListener('pointerleave', rest);
 links.forEach((a, i) => { a.addEventListener('pointerenter', e => { if (day.rows && e.pointerType === 'mouse') hold(i); }); a.addEventListener('focus', () => { if (a.matches(':focus-visible')) hold(i); }); a.addEventListener('blur', rest); });
 };
 })();
-;window.VACV&&VACV('240027',document.currentScript);
+;window.VACV&&VACV('240033',document.currentScript);
