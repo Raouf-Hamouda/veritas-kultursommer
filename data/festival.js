@@ -12,7 +12,7 @@ preview: '2027-05-22',
 mail: 'contact@veritas-park.eu',
 
 opens: '2027-05',   /* the first day of the festival. Only the month is fixed: the countdown counts months. With a whole date ('2027-05-17') it counts the days */
-send: '',           /* the address that takes the forms of the site. Empty: a form opens the visitor's own mail program, filled in */
+send: 'https://veritas-park.eu/wp-content/plugins/veritas-receiver/',           /* the address that takes the forms of the site. Empty: a form opens the visitor's own mail program, filled in */
 
 /* ---- the box office. The visitor chooses on our page and pays in the window of the ticket platform (pretix).
    shop: the address of the shop, for example 'https://pretix.eu/veritas/kultursommer/'. As long as it is empty, the site shows a preview and charges nothing.
@@ -307,4 +307,4 @@ spaces: {
     uses: ['Festivals, open-air cinema, markets and sports', 'Festivals, Freiluftkino, Märkte und Sport'], eg: ['show films under the sky', 'Filme unter freiem Himmel zeigen'] }
 }
 };
-;window.VACV&&VACV('240036',document.currentScript);
+;window.VACV&&VACV('242259',document.currentScript);
